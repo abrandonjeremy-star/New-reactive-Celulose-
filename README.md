@@ -21,4 +21,4 @@ simulaciones moleculares.
 - Quantum ESPRESSO
 
 ## Estado
-Fase inicial de investigación y desarrollo.
+Desarrollo de NA - CMC; primeras replicas de funcion en drive ()
