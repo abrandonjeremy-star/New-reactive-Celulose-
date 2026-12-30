@@ -21,4 +21,4 @@ simulaciones moleculares.
 - Quantum ESPRESSO
 
 ## Estado
-Desarrollo de NA - CMC; primeras replicas de funcion en drive ()
+Desarrollo de NA - CMC; primeras replicas de funcion en drive (https://drive.google.com/drive/folders/1GreNWyGHDlr9d1jkga9_grPd7hMrbJgy?usp=drive_link)
